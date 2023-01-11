@@ -1,3 +1,11 @@
+<p align="left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/trustdecision/trustdevice-android/blob/main/resources/logo_light.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github.com/trustdecision/trustdevice-android/blob/main/resources/logo_dark.png" />
+      <img src="https://github.com/trustdecision/trustdevice-android/blob/main/resources/logo_dark.png" alt="TrustDevice logo" width="729px" height="67px" />
+    </picture>
+</p>
+
 ## Combined with our nearly tens of billions of data samples, the comprehensive attribution success rate is above 99.5%.
 
 ## Definition
